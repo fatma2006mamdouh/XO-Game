@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XO Gamming</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <div class="sky">
+
+          <div class="stars"></div>
+          <div class="stars1"></div>
+          <div class="stars2"></div>
+          <div class="shooting-stars"></div>
+        </div>
+      </div>
+
+
+                <div class="flex">
+            <div class="container1">
+              <header>
+                <div class="player" id="xplayer" onclick="choosePlayer('X')">
+                  X
+                </div>
+                <h3 class="title">
+                  <div class="v-holder">
+                    <video
+                      class="ms-4"
+                      src="imgs/confused.mp4"
+                      autoplay
+                      loop
+                      muted
+                    ></video>
+                  </div>
+                </h3>
+                <div class="player" id="oplayer" onclick="choosePlayer('O')">
+                  O
+                </div>
+              </header>
+              <div class="board">
+                <div id="cell"></div>
+                <div id="cell"></div>
+                <div id="cell"></div>
+                <div id="cell"></div>
+                <div id="cell"></div>
+                <div id="cell"></div>
+                <div id="cell"></div>
+                <div id="cell"></div>
+                <div id="cell"></div>
+              </div>
+              <button id="restartBtn">Restart</button>
+            </div>
+          </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
